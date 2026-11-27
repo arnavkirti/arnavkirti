@@ -12,7 +12,7 @@ Final-year at IIT Roorkee. Looking for full-time SWE roles from **July 2027** (o
 - [DeFi-Dojo](https://github.com/arnavkirti/DeFi-Dojo) — ETHGlobal Agentic Ethereum, Coinbase AgentKit pool prize
 - [UnifyERP](https://github.com/arnavkirti/UnifyERP) — ERP integration middleware, Tech GC '25 1st runner-up
 
-**Building now:** an AI agent that writes and runs Jest tests for every PR, as a GitHub Action → [repo](https://github.com/arnavkirti/jestgaurd)
+**Building now:** an AI agent that writes and runs Jest tests for every PR, as a GitHub Action → [repo](https://github.com/arnavkirti/jestguard)
 
 **Stack:** TypeScript · Next.js · Node.js · Go · Python · Rust · Solidity · PostgreSQL · Docker · GitHub Actions
 

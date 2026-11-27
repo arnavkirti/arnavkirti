@@ -1,14 +1,19 @@
-### Hi, I'm Arnav
+### Hi, I'm Arnav — full-stack & Bitcoin engineer
 
-Final-year student at IIT Roorkee, who mostly `(sometimes)` writes software.
+Final-year at IIT Roorkee. Looking for full-time SWE roles from **July 2027** (open to remote) → arnav.tkd@gmail.com
 
-- **Summer of Bitcoin '26** — #2 contributor to [Shopstr](https://github.com/shopstr-eng/shopstr), 39K+ lines; grew the test suite to 2,600+ passing tests
-- **ETHGlobal Agentic Ethereum** — winner
-- **Open source** — 20+ merged PRs across Shopstr and [OWASP-BLT](https://github.com/OWASP-BLT/BLT)
-- **Final-year project** — ML defect prediction in wire-arc additive manufacturing (WAAM)
+**Open source**
+- **Summer of Bitcoin '26 @ [Shopstr](https://github.com/shopstr-eng/shopstr)** — #2 all-time contributor, **67 merged PRs**; built the CI merge gate and grew the suite to **2,610 Jest tests** · [my PRs](https://github.com/shopstr-eng/shopstr/pulls?q=is%3Apr+author%3Aarnavkirti+is%3Amerged)
+- **[OWASP BLT](https://git.owaspblt.org/BLT)** — **142 commits**, top 10 of 254 contributors (Dec 2025 – Mar 2026) across BLT, NetGuardian, Leaf and Ideas
+- Also merged in `getAlby/bitcoin-connect`, Summer of Bitcoin and BuidlGuidl
 
-`Python` `TypeScript` `React` `Next.js` `FastAPI` `Swift` `Web3` `CI/CD` `Docker` `n8n`
+**Built**
+- [HelixScan](https://github.com/arnavkirti/HelixScan) — Solana → PostgreSQL indexer, Go/Fiber backend in Docker
+- [DeFi-Dojo](https://github.com/arnavkirti/DeFi-Dojo) — ETHGlobal Agentic Ethereum, Coinbase AgentKit pool prize
+- [UnifyERP](https://github.com/arnavkirti/UnifyERP) — ERP integration middleware, Tech GC '25 1st runner-up
 
-Off the keyboard: national-level taekwondo, and a soft spot for where tech meets policy.
+**Building now:** an AI agent that writes and runs Jest tests for every PR, as a GitHub Action → [repo](https://github.com/arnavkirti/jestgaurd)
 
-<sub>I still don't know how to survive the real world, so I sit on my laptop for as long as I can. (just a joke, maybe?)</sub>
+**Stack:** TypeScript · Next.js · Node.js · Go · Python · Rust · Solidity · PostgreSQL · Docker · GitHub Actions
+
+[Portfolio](https://arnavkirti.github.io) · [Resume](https://arnavkirti.github.io/resume.pdf) · [LinkedIn](https://www.linkedin.com/in/arnav-kirti-49616a1b9/) · [X](https://x.com/ArnavKirti)
